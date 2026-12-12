@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhoneLab Pro • הורדה</title>
+<meta name="description" content="PhoneLab Pro: תיקון, עדכון ואבחון של מכשירי iPhone ו־Android, גיבוי תמונות וסרטונים ו־WhatsApp. ל־Windows.">
+<style>
+:root{--bg:#0B1020;--panel:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--text:#EAF0FF;--muted:#A6B3D1;--accent:#4F8CFF;--accent2:#7B5CFF;--ok:#3DD68C;--warn:#FFB547}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Heebo",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh;
+background-image:radial-gradient(900px 500px at 85% -10%,rgba(79,140,255,.28),transparent 60%),radial-gradient(700px 500px at 0% 20%,rgba(123,92,255,.22),transparent 60%)}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 22px 60px}
+header{display:flex;align-items:center;gap:12px}
+.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-weight:800;font-size:18px;color:#fff}
+header b{font-size:19px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;margin-top:46px}
+h1{font-size:44px;line-height:1.15;margin:0 0 14px}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:18px;margin:0 0 26px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;color:#fff;
+background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 10px 30px rgba(79,140,255,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px}
+.meta{color:var(--muted);font-size:14px;margin-top:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;backdrop-filter:blur(14px)}
+.status{display:flex;flex-direction:column;gap:12px}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.row:last-child{border:0;padding:0}
+.row span{color:var(--muted)}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:13px;font-weight:600}
+.pill.sim{background:rgba(255,181,71,.15);color:var(--warn)}
+.pill.ok{background:rgba(61,214,140,.15);color:var(--ok)}
+h2{font-size:26px;margin:56px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feat h3{margin:0 0 6px;font-size:17px}
+.feat p{margin:0;color:var(--muted);font-size:15px}
+.ico{width:38px;height:38px;border-radius:12px;background:rgba(79,140,255,.16);display:grid;place-items:center;margin-bottom:12px;font-size:19px}
+ol.steps{margin:0;padding-inline-start:20px;color:var(--muted)}
+ol.steps li{margin:6px 0}
+ol.steps b{color:var(--text)}
+.rel{margin-bottom:14px}
+.rel h3{margin:0;font-size:18px;display:flex;gap:10px;align-items:baseline}
+.rel h3 small{color:var(--muted);font-weight:400;font-size:14px}
+.rel ul{margin:8px 0 0;padding-inline-start:20px;color:var(--muted)}
+.empty{color:var(--muted)}
+footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}h1{font-size:34px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="logo">PL</div><b>PhoneLab Pro</b></header>
+
+  <section class="hero">
+    <div>
+      <h1>מעבדת הטלפונים <span>במחשב אחד</span></h1>
+      <p class="lead">תיקון, עדכון ואבחון של iPhone ו־Android, גיבוי תמונות וסרטונים וגיבוי WhatsApp. הכול נשמר אצלך במחשב בלבד.</p>
+      <a class="btn" id="dl" href="https://github.com/orelb0302-wq/phonelab-pro-releases/releases/latest/download/PhoneLabPro-win-Setup.exe">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>
+        הורדה ל־Windows
+      </a>
+      <div class="meta" id="meta">Windows 10 ו־11, 64 ביט • מתעדכנת לבד</div>
+    </div>
+    <div class="card status">
+      <div class="row"><span>גרסה אחרונה</span><b id="ver">טוען…</b></div>
+      <div class="row"><span>פורסמה</span><b id="date">—</b></div>
+      <div class="row"><span>מצב</span><b><span class="pill sim">גרסת ניסוי, חלק מהפעולות בסימולציה</span></b></div>
+      <div class="row"><span>עדכונים</span><b><span class="pill ok">אוטומטיים, באישורך</span></b></div>
+    </div>
+  </section>
+
+  <h2>מה יש בפנים</h2>
+  <div class="grid">
+    <div class="card feat"><div class="ico">📷</div><h3>תמונות וסרטונים</h3><p>גיבוי מלא מ־iPhone ומ־Android, שמירת מבנה התיקיות, Live Photos יחד, אימות והמשך אחרי ניתוק.</p></div>
+    <div class="card feat"><div class="ico">💬</div><h3>WhatsApp</h3><p>גיבוי ואימות הגיבוי על המחשב, בלי ענן.</p></div>
+    <div class="card feat"><div class="ico">🛠️</div><h3>תיקון ועדכון</h3><p>זיהוי מכשיר, אבחון, ועדכון קושחה בבטחה, בלי לעקוף נעילות או הצפנה.</p></div>
+  </div>
+
+  <h2>התקנה</h2>
+  <div class="card">
+    <ol class="steps">
+      <li><b>מורידים</b> את PhoneLabPro-win-Setup.exe מהכפתור למעלה.</li>
+      <li><b>פותחים</b> את הקובץ. אם Windows מציג "Windows protected your PC", לוחצים "More info" ואז "Run anyway". זה קורה כי הגרסה עדיין לא חתומה דיגיטלית.</li>
+      <li><b>זהו.</b> התוכנה נפתחת ותבדוק עדכונים לבד. כשיש גרסה חדשה מופיע פס כחול למעלה, ולוחצים "התקן והפעל מחדש".</li>
+    </ol>
+  </div>
+
+  <h2>מה חדש</h2>
+  <div id="notes" class="card"><div class="empty">טוען את רשימת הגרסאות…</div></div>
+
+  <footer>PhoneLab Pro • נתוני לקוחות נשמרים רק במחשב שלך. האתר הזה מכיל רק קבצי התקנה ועדכונים.</footer>
+</div>
+<script>
+const REPO = "orelb0302-wq/phonelab-pro-releases";
+const fmt = d => new Date(d).toLocaleDateString("he-IL", { day: "numeric", month: "long", year: "numeric" });
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function items(body) {
+  return (body || "").split("\n").map(l => l.trim()).filter(l => /^[-*] /.test(l)).map(l => l.slice(2).replace(/[*_`]/g, ""));
+}
+fetch(`https://api.github.com/repos/${REPO}/releases?per_page=8`).then(r => r.ok ? r.json() : []).then(list => {
+  list = list.filter(r => !r.draft);
+  const box = document.getElementById("notes");
+  if (!list.length) { box.innerHTML = '<div class="empty">עדיין אין גרסאות.</div>'; document.getElementById("ver").textContent = "—"; return; }
+  const latest = list[0];
+  document.getElementById("ver").textContent = latest.tag_name.replace(/^v/, "");
+  document.getElementById("date").textContent = fmt(latest.published_at);
+  const setup = (latest.assets || []).find(a => /Setup\.exe$/i.test(a.name));
+  if (setup) document.getElementById("meta").textContent = `Windows 10 ו־11, 64 ביט • ${(setup.size / 1048576).toFixed(0)}MB • מתעדכנת לבד`;
+  box.innerHTML = list.map(r => {
+    const li = items(r.body).map(t => `<li>${esc(t)}</li>`).join("");
+    return `<div class="rel"><h3>${esc(r.tag_name.replace(/^v/, ""))} <small>${fmt(r.published_at)}</small></h3>${li ? `<ul>${li}</ul>` : ""}</div>`;
+  }).join("");
+}).catch(() => { document.getElementById("notes").innerHTML = '<div class="empty">לא ניתן לטעון כרגע.</div>'; });
+</script>
+</body>
+</html>
